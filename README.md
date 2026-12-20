@@ -9,6 +9,7 @@ Unix `wc`/`grep`-style command-line text analysis tool written in C++ using C-st
 ./textstat <file> -t <N>           # Top N most frequent words (1-50)
 ./textstat <file> -r <old> <new>   # Replace word and print to stdout
 ./textstat <file> -h               # Letter frequency histogram
+```
 
 ## Build
 ```bash
